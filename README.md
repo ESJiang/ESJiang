@@ -46,9 +46,10 @@
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    21 mins             ██████████████████░░░░░░░   71.87 % 
-Text                     8 mins              ███████░░░░░░░░░░░░░░░░░░   27.82 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Other                    21 mins             ██████████████████░░░░░░░   71.55 % 
+Text                     8 mins              ███████░░░░░░░░░░░░░░░░░░   27.67 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+Kusto                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
 VS Code                  30 mins             █████████████████████████   100.00 % 
@@ -61,7 +62,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 03/12/2026 06:02:14 UTC
+ Last Updated on 04/12/2026 06:42:05 UTC
 <!--END_SECTION:waka-->
 
 ## 🔗 My Contribution Graph
