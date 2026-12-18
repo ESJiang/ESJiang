@@ -34,7 +34,7 @@
 [![Perl](https://img.shields.io/badge/perl-B56727?style=for-the-badge&logo=perl)](https://github.com/ESJiang)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C374%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C374%20hrs%2034%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20min-blue?style=flat)
 
@@ -46,10 +46,13 @@
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Text                     11 mins             █████████████████████████   100.00 % 
+PostScript               24 mins             ███████████████░░░░░░░░░░   60.63 % 
+Text                     11 mins             ███████░░░░░░░░░░░░░░░░░░   28.42 % 
+Other                    4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+Kusto                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 🔥 Editors: 
-VS Code                  11 mins             █████████████████████████   100.00 % 
+VS Code                  40 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -59,7 +62,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 17/12/2026 12:12:55 UTC
+ Last Updated on 18/12/2026 11:53:13 UTC
 <!--END_SECTION:waka-->
 
 ## 🔗 My Contribution Graph
