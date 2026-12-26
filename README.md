@@ -46,13 +46,12 @@
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Kusto                    9 mins              ███████████████░░░░░░░░░░   59.65 % 
-Text                     3 mins              ██████░░░░░░░░░░░░░░░░░░░   23.37 % 
-PostScript               2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
+Text                     3 mins              ███████████████░░░░░░░░░░   58.17 % 
+Kusto                    2 mins              █████████░░░░░░░░░░░░░░░░   36.13 % 
+Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
 
 🔥 Editors: 
-VS Code                  16 mins             █████████████████████████   100.00 % 
+VS Code                  6 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -62,7 +61,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 25/12/2026 12:56:27 UTC
+ Last Updated on 26/12/2026 12:15:33 UTC
 <!--END_SECTION:waka-->
 
 ## 🔗 My Contribution Graph
